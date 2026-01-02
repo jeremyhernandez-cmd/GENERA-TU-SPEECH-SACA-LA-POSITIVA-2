@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
 
-# Run and deploy your AI Studio app
+# 🚀 Speech Master Pro
 
-This contains everything you need to run your app locally.
+Gestor profesional de discursos y frases positivas con sistema de variables inteligentes.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1tUc8pM3GGYhFlKT4yhE1nJ_RGfn06sK3
+## 🛠️ Tecnologías
+- **React 19**
+- **Tailwind CSS**
+- **Lucide Icons**
+- **Vite** (Build Tool)
 
-## Run Locally
+## 📦 Despliegue en Vercel
+1. Sube este código a un repositorio en **GitHub**.
+2. Ve a [Vercel](https://vercel.com).
+3. Haz clic en **"Add New"** > **"Project"**.
+4. Importa tu repositorio.
+5. Vercel detectará automáticamente que es un proyecto de Vite. Haz clic en **"Deploy"**.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 💾 Nota sobre los datos
+Esta aplicación utiliza `localStorage`. Esto significa que los datos se guardan **localmente en tu navegador**. Para no perder tus frases:
+- Usa la función **"RESPALDO"** (botón de disquete) para descargar un archivo `.json`.
+- Usa **"CARGAR"** para restaurar tus datos en cualquier otro navegador o dispositivo.
